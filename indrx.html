@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindArena – Decision Battle Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app">
+
+        <!-- Header -->
+        <header class="header">
+            <h1>🧠 MindArena</h1>
+            <p class="subtitle">Real-Time Decision Battle</p>
+        </header>
+
+        <!-- Scenario Area -->
+        <section id="arena" class="arena hidden">
+
+            <div id="scenarioCard" class="scenario-card">
+                <h2 id="scenarioTitle"></h2>
+                <p id="scenarioText"></p>
+            </div>
+
+            <!-- Options -->
+            <div id="choices" class="choices">
+                <button class="choice-btn" id="choice1"></button>
+                <button class="choice-btn" id="choice2"></button>
+            </div>
+
+            <!-- Timer Ring -->
+            <div class="timer-container">
+                <svg class="progress-ring" width="120" height="120">
+                    <circle class="progress-ring-bg" cx="60" cy="60" r="52" />
+                    <circle id="timerRing" class="progress-ring-fill" cx="60" cy="60" r="52" />
+                </svg>
+                <div id="timerText" class="timer-text">10</div>
+            </div>
+
+        </section>
+
+        <!-- Start Panel -->
+        <div id="startPanel" class="start-panel">
+            <h2>Enter the Arena.</h2>
+            <p>Make the fastest, smartest choices. Survive the scenarios.</p>
+            <button id="startBtn" class="start-btn">Begin Battle</button>
+        </div>
+
+        <!-- Result Section -->
+        <section id="resultScreen" class="result-screen hidden">
+            <h2 id="resultTitle"></h2>
+            <p id="resultMessage"></p>
+            <button id="nextRoundBtn" class="next-btn">Next Round</button>
+        </section>
+
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

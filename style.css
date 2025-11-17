@@ -1,0 +1,119 @@
+/* GLOBAL */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: radial-gradient(circle at top, #101426, #05070d);
+    color: #fff;
+    overflow: hidden;
+}
+
+/* Header */
+.header {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.subtitle {
+    opacity: 0.7;
+    font-size: 0.9rem;
+    margin-top: -5px;
+}
+
+/* Start Panel */
+.start-panel {
+    margin-top: 100px;
+    text-align: center;
+}
+
+.start-btn, .next-btn, .choice-btn {
+    padding: 15px 30px;
+    border: none;
+    font-size: 1.1rem;
+    border-radius: 15px;
+    cursor: pointer;
+    color: #fff;
+    background: linear-gradient(135deg, #4c6ef5, #5b8cff);
+    transition: 0.2s;
+}
+
+.start-btn:hover, 
+.choice-btn:hover, 
+.next-btn:hover {
+    transform: scale(1.07);
+}
+
+/* Arena Layout */
+.arena {
+    margin-top: 40px;
+    text-align: center;
+}
+
+/* Scenario Card */
+.scenario-card {
+    background: rgba(255, 255, 255, 0.08);
+    padding: 20px;
+    width: 80%;
+    margin: 0 auto;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.08);
+    box-shadow: 0px 0px 15px rgba(0, 132, 255, 0.4);
+}
+
+/* Choices */
+.choices {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.choice-btn {
+    width: 40%;
+}
+
+/* Timer Ring */
+.timer-container {
+    margin: 40px auto 0 auto;
+    position: relative;
+    width: 120px;
+    height: 120px;
+}
+
+.progress-ring-bg {
+    stroke: rgba(255,255,255,0.1);
+    stroke-width: 10;
+    fill: none;
+}
+
+.progress-ring-fill {
+    stroke: #4c6ef5;
+    stroke-width: 10;
+    fill: none;
+    stroke-dasharray: 326;
+    stroke-dashoffset: 0;
+    transform: rotate(-90deg);
+    transform-origin: 50% 50%;
+    transition: stroke-dashoffset 0.2s linear;
+}
+
+.timer-text {
+    position: absolute;
+    font-size: 2rem;
+    top: 36px;
+    left: 46px;
+}
+
+/* Results */
+.result-screen {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.hidden {
+    display: none;
+}
